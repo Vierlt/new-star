@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <title>小石的心灵之旅</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: sans-serif;
+      padding: 0;
+      min-height: 100vh;        /* 页面至少撑满一屏 */
+  display: flex;            /* 变成纵向弹性布局 */
+  flex-direction: column;
+    }
+main {
+  flex: 1;                  /* 中间吃掉所有剩余空间，把页脚顶到底 */
+}
+    /* 顶部：深色通栏 */
+    header {
+      background-color: #1F2430;
+      color: #ffffff;
+      padding: 24px 20px;
+    }
+
+    /* 标题：居中 + 字体 */
+    .site-title {
+      text-align: center;
+      font-family: "Microsoft YaHei", sans-serif;
+      font-size: 28px;
+      font-weight: 700;
+    }
+
+    /* 中间：浅灰底通栏 */
+    main {
+      background-color: #F7F8F6;
+      padding: 32px 0;
+      flex: 1;
+    }
+
+    /* 正文限宽居中 */
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* 默认：手机，单列 */
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    /* 两栏里的每一块：白底卡片 */
+    .two-col > section {
+      background-color: #ffffff;
+      padding: 20px;
+      border-radius: 12px;
+    }
+
+    /* 屏幕够宽时：改成两列 */
+    @media (min-width: 760px) {
+      .two-col {
+        grid-template-columns: 1fr 1fr;
+        gap: 32px;
+        align-items: center;
+      }
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 8px;
+    }
+
+    /* 底部：和顶部呼应 */
+    footer {
+      background-color: #1F2430;
+      color: #cccccc;
+      padding: 16px 20px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-title">小石小石你真棒</header>
+
+  <main>
+    <div class="wrap">
+      <section class="two-col">
+        <section>
+          落日为厚重的云镶上一圈耀眼的金边，云层大部分沉在阴影里，可边缘依旧闪着光。就像梦想，很多时候它藏在沉寂与平淡之中，不会时时刻刻都光芒万丈，也常常要熬过漫长黯淡的时刻。不必焦虑暂时看不到结果，不必因为眼下的沉寂就怀疑方向。那些默默沉淀、坚持往前走的日子，都在慢慢为我们勾勒光亮的轮廓。只要心怀期许，耐心等候，属于我们的那束光，终会漫过来，照亮前行的路。
+        </section>
+
+        <section>
+          小石库里的风景照
+          <img src="风景照.jpg" alt="美景">
+        </section>
+      </section>
+    </div>
+  </main>
+
+  <footer>联系电话10086</footer>
+</body>
+</html>
